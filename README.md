@@ -167,9 +167,4 @@ The Audi branding and vehicle shown in the demonstration screenshots are for ill
 
 ## First public release checklist
 
-- Create the public GitHub repository `Tobbe7612/leasing-tracker-card` and upload this project.
-- Enable Issues, and add a repository description and relevant topics such as `home-assistant`, `lovelace`, `dashboard`, and `hacs`.
-- Confirm rights to redistribute the included demonstration vehicle image, or replace it with an asset you can publish.
-- Add a genuine mobile screenshot when one is available.
-- Confirm GitHub Actions passes, then publish a full GitHub release tagged `v1.0.0`.
-- For default HACS/Marketplace catalog inclusion, submit the repository to `hacs/default` after the checks and release are ready. Until then, users can add it by repository link.
+- Publish the first GitHub release tagged v1.0.0
