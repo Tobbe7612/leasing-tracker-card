@@ -2,7 +2,10 @@
 
 A responsive, brand-independent Home Assistant Lovelace card for tracking mileage against a vehicle leasing contract. Use any vehicle make and model, set your own vehicle name and brand, and optionally provide your own vehicle image and brand logo. Both image options can be omitted. Audi is only the vehicle used in the included demonstration screenshot and example configuration.
 
-[![Open in HACS / Home Assistant Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Tobbe7612&repository=leasing-mileage-card&category=plugin)
+[![Open in HACS / Home Assistant Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Tobbe7612&repository=leasing-tracker-card&category=plugin)
+[![Validate](https://github.com/Tobbe7612/leasing-tracker-card/actions/workflows/validate.yaml/badge.svg)](https://github.com/Tobbe7612/leasing-tracker-card/actions/workflows/validate.yaml)
+[![Latest release](https://img.shields.io/github/v/release/Tobbe7612/leasing-tracker-card)](https://github.com/Tobbe7612/leasing-tracker-card/releases)
+[![License](https://img.shields.io/github/license/Tobbe7612/leasing-tracker-card)](LICENSE)
 
 ## Features
 
@@ -26,11 +29,11 @@ This is a demonstration using an Audi Q4. A genuine mobile screenshot is not cur
 
 ### HACS
 
-Until the repository is included in the default catalog, add `Tobbe7612/leasing-mileage-card` as a custom repository of type **Dashboard** in HACS, then download it. HACS installs the card JavaScript under `/config/www/community/leasing-mileage-card/` and registers the dashboard resource. Use the resource URL HACS provides, commonly `/hacsfiles/leasing-mileage-card/leasing-mileage-card.js`.
+Until the repository is included in the default catalog, add `Tobbe7612/leasing-tracker-card` as a custom repository of type **Dashboard** in HACS, then download it. HACS installs the card JavaScript under `/config/www/community/leasing-tracker-card/` and registers the dashboard resource. Use the resource URL HACS provides, commonly `/hacsfiles/leasing-tracker-card/leasing-mileage-card.js`.
 
 ### Home Assistant Marketplace
 
-Home Assistant 2026.11 and later includes Marketplace. While this repository is not in the default catalog, open it with the Marketplace link above or add it from the repository URL. Install the dashboard card and use the resource URL shown by the install flow. If dashboard resources are YAML-managed, add that resource there yourself. Marketplace installs the card JavaScript; it does not place the demonstration vehicle image at the custom `/local/leasing-mileage/` path used by the example.
+Home Assistant 2026.11 and later includes Marketplace. While `Tobbe7612/leasing-tracker-card` is not in the default catalog, open it with the Marketplace link above or add it from that repository URL. Install the dashboard card and use the resource URL shown by the install flow. If dashboard resources are YAML-managed, add that resource there yourself. Marketplace installs the card JavaScript; it does not place the demonstration vehicle image at the custom `/local/leasing-mileage/` path used by the example.
 
 HACS and Marketplace use the same `hacs.json` metadata. Catalog inclusion is a separate step: the repository needs its checks and release in place, then must be submitted to the HACS default catalog.
 
@@ -160,7 +163,7 @@ The Audi branding and vehicle shown in the demonstration screenshots are for ill
 
 ## First public release checklist
 
-- Create the public GitHub repository `Tobbe7612/leasing-mileage-card` and upload this project.
+- Create the public GitHub repository `Tobbe7612/leasing-tracker-card` and upload this project.
 - Enable Issues, and add a repository description and relevant topics such as `home-assistant`, `lovelace`, `dashboard`, and `hacs`.
 - Confirm rights to redistribute the included demonstration vehicle image, or replace it with an asset you can publish.
 - Add a genuine mobile screenshot when one is available.
