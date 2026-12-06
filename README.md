@@ -2,9 +2,7 @@
 
 A responsive, brand-independent Home Assistant Lovelace card for tracking mileage against a vehicle leasing contract. Use any vehicle make and model, set your own vehicle name and brand, and optionally provide your own vehicle image and brand logo. Both image options can be omitted. Audi is only the vehicle used in the included demonstration screenshot and example configuration.
 
-[![Open in HACS / Home Assistant Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Tobbe7612&repository=leasing-tracker-card&category=plugin)
-[![Validate](https://github.com/Tobbe7612/leasing-tracker-card/actions/workflows/validate.yaml/badge.svg)](https://github.com/Tobbe7612/leasing-tracker-card/actions/workflows/validate.yaml)
-[![Latest release](https://img.shields.io/github/v/release/Tobbe7612/leasing-tracker-card)](https://github.com/Tobbe7612/leasing-tracker-card/releases)
+[![Validate](https://github.com/Tobbe7612/leasing-tracker-card/actions/workflows/validate.yaml/badge.svg?branch=main)](https://github.com/Tobbe7612/leasing-tracker-card/actions/workflows/validate.yaml)
 [![License](https://img.shields.io/github/license/Tobbe7612/leasing-tracker-card)](LICENSE)
 
 ## Features
@@ -24,6 +22,10 @@ A responsive, brand-independent Home Assistant Lovelace card for tracking mileag
 ![Leasing Mileage Card running in Home Assistant on desktop](Audi%20Leasing%20Tracker_%20K%C3%B6rstr%C3%A4cka%20och%20prognos.png)
 
 This is a demonstration using an Audi Q4. A genuine mobile screenshot is not currently included; add one when available. The screenshot is illustrative and does not imply affiliation with Audi.
+
+<!-- ha-marketplace:exclude-start -->
+
+[![Open in HACS / Home Assistant Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Tobbe7612&repository=leasing-tracker-card&category=plugin)
 
 ## Installation
 
@@ -46,6 +48,8 @@ HACS and Marketplace use the same `hacs.json` metadata. Catalog inclusion is a s
 5. Reload the dashboard.
 
 The image under the repository's `www/` folder is not automatically exposed by Home Assistant at `/local/`. Copy it to Home Assistant's `/config/www/` folder yourself. You can instead omit the image or supply your own.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
