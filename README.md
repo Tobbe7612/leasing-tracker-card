@@ -21,7 +21,7 @@ A responsive, brand-independent Home Assistant Lovelace card for tracking mileag
 
 ![Leasing Mileage Card running in Home Assistant on desktop](Audi%20Leasing%20Tracker_%20K%C3%B6rstr%C3%A4cka%20och%20prognos.png)
 
-This is a demonstration using an Audi Q4. A genuine mobile screenshot is not currently included; add one when available. The screenshot is illustrative and does not imply affiliation with Audi.
+This is a demonstration using an Audi Q4. The screenshot is illustrative and does not imply affiliation with Audi.
 
 <!-- ha-marketplace:exclude-start -->
 
