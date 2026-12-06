@@ -1,0 +1,9 @@
+{
+  "name": "leasing-mileage-card",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone configurable Home Assistant leasing mileage Lovelace card",
+  "scripts": {
+    "test": "node --test"
+  }
+}

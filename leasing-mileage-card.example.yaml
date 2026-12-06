@@ -1,0 +1,18 @@
+type: custom:leasing-mileage-card
+entity: sensor.hem_audi_q4_mileage
+
+vehicle_name: "Audi Q4 e-tron Sportback"
+vehicle_brand: "Audi"
+vehicle_image: "/local/leasing-mileage/vehicles/audi-q4.webp"
+
+contract_start: "2026-11-12"
+contract_end: "2029-11-11"
+
+start_km: 0
+year_2_start_km: null
+year_3_start_km: null
+contract_end_km: null
+
+annual_limit_km: 25000
+total_limit_km: 75000
+distance_unit: "mil"
