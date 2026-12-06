@@ -164,7 +164,3 @@ The GitHub workflow runs those checks and the HACS action with the `plugin` cate
 The original card code and documentation are offered under the MIT License; see [LICENSE](LICENSE). The included demonstration vehicle image is separate from the MIT-licensed code and documentation; its redistribution rights are not specified here. Confirm you have permission to publish it or replace it with an image you can redistribute.
 
 The Audi branding and vehicle shown in the demonstration screenshots are for illustrative purposes only. This project is independent and is not affiliated with, endorsed by, or sponsored by Audi AG. Users can replace the vehicle image and logo with their own assets.
-
-## First public release checklist
-
-- Publish the first GitHub release tagged v1.0.0
